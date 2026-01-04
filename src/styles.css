@@ -24,7 +24,7 @@ header {
 nav {
     display: flex;
     justify-content: center;
-    gap: 1rem;
+    gap: 1.2rem;
 }
 
 nav button {
@@ -33,7 +33,7 @@ nav button {
     padding: 0.5rem 1rem;
     cursor: pointer;
     border-radius: 5px;
-    font-size: 1rem;
+    font-size: 1.3rem;
     transition: background-color 0.3s ease;
 }
 
